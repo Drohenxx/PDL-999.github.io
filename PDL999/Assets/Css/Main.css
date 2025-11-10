@@ -16,6 +16,11 @@ body {
     box-shadow: 5px 3px 3px white;
 }
 
+input,
+label {
+    display: none;
+}
+
 /* Modificando los servicios de la barra de navegación */
 nav {
     display: flex;
@@ -375,6 +380,35 @@ hr {
 
 /* Creando version Movil */
 @media (max-width: 767px) {
+
+    /* Modificando barra de navegación */
+    label {
+        display: initial;
+
+    }
+
+    label img {
+        height: 40px;
+    }
+
+    nav {
+        position: absolute;
+        width: 100%;
+        top: 70px;
+        background-color: rgb(222, 224, 224);
+        color: black;
+        display: none;
+    }
+
+    nav li {
+        padding: 10px;
+    }
+
+    #menu:checked~nav {
+        display: block;
+
+
+    }
 
     html {
         overflow-x: hidden;
